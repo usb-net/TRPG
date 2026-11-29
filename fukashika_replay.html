@@ -195,6 +195,7 @@ td:last-child{white-space:nowrap}
 <script>
 document.querySelectorAll('.dl').forEach(function(btn){btn.addEventListener('click',function(){
   var msg=btn.nextElementSibling;
+  if(window.self!==window.top){msg.textContent='この画面ではダウンロードできません。GitHub Pagesの公開ページから試してください。';return;}
   try{var b=atob(document.getElementById('rawlog').textContent.trim());var u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
   var url=URL.createObjectURL(new Blob([u],{type:'text/html'}));var a=document.createElement('a');a.href=url;a.download='fukashika_ccfolia_log.html';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},2000);msg.textContent='';}
   catch(e){msg.textContent='ダウンロードできませんでした。ファイルを保存してから開き直してお試しください。';}
