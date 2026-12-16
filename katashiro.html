@@ -65,7 +65,7 @@ table{width:100%;border-collapse:collapse;font-family:var(--gothic);font-size:14
 .tank i{position:absolute;bottom:-16px;width:var(--s);height:var(--s);border-radius:50%;border:1px solid rgba(205,255,235,.75);background:rgba(190,255,228,.2);animation:up var(--t) linear var(--w) infinite}@keyframes up{to{transform:translate(8px,-340px)}}
 /* 2日目：色が抜け、ときどき乱れる */
 .mono .face,.mono .voice,.mono .memo,.mono .bubble,.mono .day,.mono .ch-no{filter:grayscale(1)}
-.mono .day svg{animation:jit 4s steps(1) infinite}.gl .kan{position:relative;overflow:hidden;animation:jit 3s steps(1) infinite}.gl .kan::before,.gl .kan::after{content:"";position:absolute;left:0;right:0;height:9px;background:#dfe8e5}.gl .kan::before{top:26px;transform:translateX(-18px)}.gl .kan::after{top:43px;transform:translateX(26px);background:#7d8b87}
+.mono .day svg{animation:jit 4s steps(1) infinite}.gl .kan{position:relative;overflow:hidden}.gl .kan::before,.gl .kan::after{content:"";position:absolute;left:0;right:0;height:9px;background:#dfe8e5}.gl .kan::before{top:26px;transform:translateX(-18px)}.gl .kan::after{top:43px;transform:translateX(26px);background:#7d8b87}
 @keyframes jit{0%,84%,92%,100%{transform:none}86%{transform:translateX(-5px)}89%{transform:translateX(4px) skewX(-6deg)}}
 .ending{margin:44px 0 0}.stamp{font-size:54px;font-weight:800;letter-spacing:.12em;line-height:1.2;margin:0 0 16px}
 .rc h3{display:flex;align-items:center;gap:12px;font-size:21px;margin:0 0 10px}.rc td:first-child,.rc td:last-child{white-space:nowrap}.rc td:first-child{font-weight:700}
